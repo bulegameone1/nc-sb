@@ -1,0 +1,12 @@
+{
+  "name": "nc-sb",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js", "build": "echo no build" },
+  "engines": { "node": ">=20" }
+}
+
+
+
+
+
